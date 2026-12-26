@@ -27,8 +27,9 @@
 
 ```yaml
 name:       P4vii
-location:   "Tamil Nadu, India"
-focus:      Python · Flutter · Backend Development
+location:   "404 Location Not Found"
+building:   "Currently building something that hopefully works"
+focus:      Python · Flutter · AI Tools
 fun_fact:   "Every error has a story. I just debug until I find it."
 ```
 
@@ -143,12 +144,9 @@ fun_fact:   "Every error has a story. I just debug until I find it."
 
 <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
 <img src="https://img.shields.io/badge/Google_Antigravity-e74c3c?style=for-the-badge&logo=google&logoColor=white" />
-
-<br/><br/>
+<br/>
 
 **AI-powered learning · Coding assistance · Debugging · Problem solving**
-
-*Using AI to learn faster, build smarter, and improve development skills.*
 
 </div>
 
