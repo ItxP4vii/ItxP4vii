@@ -133,14 +133,22 @@ I believe AI is a development assistant, not a replacement for understanding the
 ## 07 — github stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ItxP4vii&show_icons=true&theme=transparent&title_color=ff3333&icon_color=ff3333&text_color=ffffff&border_color=ff3333" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItxP4vii&layout=compact&theme=transparent&title_color=ff3333&text_color=ffffff&border_color=ff3333" width="49%" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=ItxP4vii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff3333&icon_color=ff3333&text_color=ffffff"
+    height="170"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItxP4vii&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff3333&text_color=ffffff"
+    height="170"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ItxP4vii&theme=dark&ring=ff3333&fire=ff3333&currStreakLabel=ff3333&border=ff3333" width="70%" />
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=ItxP4vii&theme=dark&hide_border=true&ring=ff3333&fire=ff3333&currStreakLabel=ff3333"
+    width="70%"
+  />
 </p>
-
 **Contribution Snake**
 
 <p align="center">
