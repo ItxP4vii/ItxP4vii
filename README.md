@@ -1,20 +1,30 @@
-```bash
+```html
+<div align="center">
+
+```text
 ~/github/ItxP4vii $ whoami
-Pavithran K
-Python Developer · Flutter Developer · Backend Explorer
 ```
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=Python+Developer;Flutter+Application+Developer;Backend+Development+Enthusiast;Building+Ideas+Into+Reality" />
-</p>
+<h1>ItxP4vii</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/ItxP4vii?style=flat&color=ff3333&label=Followers"/>
-  <img src="https://komarev.com/ghpvc/?username=ItxP4vii&style=flat&color=ff3333&label=Profile+Views"/>
-</p>
+<h3> Flutter Developer · Python Developer</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E74C3C&center=true&vCenter=true&width=650&lines=Building+projects+by+day;Learning+systems+by+night;Exploring+technology+every+day" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/ItxP4vii">
+<img src="https://img.shields.io/badge/GitHub-ItxP4vii-e74c3c?style=flat-square&logo=github&logoColor=white&labelColor=0d0505" />
+</a>
+<a href="https://github.com/ItxP4vii">
+<img src="https://img.shields.io/badge/Status-Building-e74c3c?style=flat-square&labelColor=0d0505" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=ItxP4vii&style=flat-square&color=e74c3c&labelColor=0d0505&label=views" />
+
+</div>
 
 ---
-
+```
 ## 01 — init
 
 ```yaml
