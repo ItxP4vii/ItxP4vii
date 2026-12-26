@@ -1,191 +1,163 @@
-<!-- PROFILE HEADER -->
-
-<h1 align="center">⚡ PAVITHRAN K</h1>
-
-<h3 align="center">
-  <code>Python Developer | Flutter Developer | Tech Enthusiast</code>
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Flutter+%2B+Python+Developer;Exploring+Backend+%26+IT+Infrastructure;Learning.+Building.+Improving." />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Development-ff3333?style=for-the-badge&labelColor=0d0d0d"/>
-  <img src="https://img.shields.io/badge/LOCATION-Tamil%20Nadu-ff3333?style=for-the-badge&labelColor=0d0d0d"/>
-</p>
-
----
-
-## `01 — whoami`
-
 ```bash
-$ whoami
+~/github/ItxP4vii $ whoami
 Pavithran K
-
-$ education
-Bachelor of Computer Applications (BCA)
-
-$ interests
-Software Development
-Computer Hardware
-IT Infrastructure
-Backend Development
-
-$ currently_building
-NearServ — Local Service Provider Platform
-
-$ philosophy
-Learn → Build → Debug → Improve
+Python Developer · Flutter Developer · Backend Explorer
 ```
 
-I'm a technology enthusiast interested in building useful applications and understanding how computers and software work.
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=Python+Developer;Flutter+Application+Developer;Backend+Development+Enthusiast;Building+Ideas+Into+Reality](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=17\&duration=3000\&pause=1000\&color=FF3333\&center=true\&vCenter=true\&width=650\&lines=Python+Developer;Flutter+Application+Developer;Backend+Development+Enthusiast;Building+Ideas+Into+Reality)"/> \</p>
 
-- 💻 Developing applications with Flutter and Python.
-- ⚙️ Exploring backend development and REST APIs.
-- 🗄️ Working with MySQL databases.
-- 🔧 Interested in computer hardware and troubleshooting.
-- 🚀 Learning through practical projects.
+\<p align="center">   \<img src="[https://img.shields.io/github/followers/ItxP4vii?style=flat&color=ff3333&label=Followers](https://img.shields.io/github/followers/ItxP4vii?style=flat\&color=ff3333\&label=Followers)"/>   \<img src="[https://komarev.com/ghpvc/?username=ItxP4vii&style=flat&color=ff3333&label=Profile+Views](https://komarev.com/ghpvc/?username=ItxP4vii\&style=flat\&color=ff3333\&label=Profile+Views)"/> \</p>
 
 ---
 
-## `02 — tech arsenal`
+## 01 — init
 
-### Programming Languages
+```yaml
+name:       Pavithran K
+location:   "Tamil Nadu, India"
+education:  BCA
+focus:      Python · Flutter · Backend Development
+building:   NearServ — Local Service Provider Platform
+database:   MySQL
+interests:  Hardware · Networking · Cloud Computing
+ai_assist:  ChatGPT for learning, debugging and problem-solving
+fun_fact:   "Every error has a story. I just debug until I find it."
+```
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,dart,mysql&theme=dark"/>
-</p>
+I enjoy turning ideas into working applications. Currently exploring mobile development, backend architecture, and the technology behind computer systems.
 
-### Development & Frameworks
+## 02 — arsenal
 
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,fastapi&theme=dark"/>
-</p>
+**Languages**
 
-### Tools & Platforms
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,dart,mysql&theme=dark](https://skillicons.dev/icons?i=python,dart,mysql\&theme=dark)"/>
+\</p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,androidstudio,postman&theme=dark"/>
-</p>
+**Mobile & Backend Development**
 
----
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,fastapi&theme=dark](https://skillicons.dev/icons?i=flutter,fastapi\&theme=dark)"/>
+\</p>
 
-## `03 — featured project`
+**Database & Development**
 
-### 🔴 NearServ
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode\&theme=dark)"/>
+\</p>
 
-**An On-Demand Geo-Targeted Local Service Provider Platform**
+My current development workflow revolves around Python and Flutter. I use FastAPI to build backend APIs and MySQL to manage application data.
 
-A Flutter-based application designed to connect customers with nearby local service providers.
+## 03 — pipeline
 
-**Technology Stack**
-
-- Flutter — Mobile App
-- Python — Backend
-- FastAPI — REST API
-- MySQL — Database
-
-**Core Features**
-
-- Location-based service discovery
-- Customer and provider registration
-- Provider profiles and availability
-- Service booking management
-- Ratings and reviews
-- Admin management
-
----
-
-## `04 — current learning`
+Most of my application development follows a simple pattern: build the mobile interface, connect it to the backend, manage the data, and test the complete workflow.
 
 ```text
-Python Development       Learning & Building
-Flutter Development      Learning & Building
-Backend Development      Improving
-MySQL                    Practicing
-Git & GitHub             Practicing
-Computer Hardware        Exploring
-Networking               Exploring
-Cloud Computing          Exploring
-Cybersecurity            Exploring
+     Flutter Mobile App
+             |
+             v
+       FastAPI Backend
+             |
+             v
+        REST APIs
+             |
+             v
+        MySQL Database
+             |
+             v
+       Testing & Debugging
+             |
+             v
+       Working Application
 ```
 
-*Always improving through hands-on practice.*
+One of my current projects, NearServ, follows this architecture to connect customers with nearby local service providers.
+
+## 04 — tools & infrastructure
+
+| Tool           | Purpose             |
+| -------------- | ------------------- |
+| Python         | Backend programming |
+| Flutter        | Mobile development  |
+| FastAPI        | API development     |
+| MySQL          | Database management |
+| XAMPP          | Local development   |
+| VS Code        | Code editor         |
+| Android Studio | Android emulator    |
+| Git            | Version control     |
+| GitHub         | Code hosting        |
+
+## 05 — stack
+
+**Mobile & Frontend**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart&theme=dark](https://skillicons.dev/icons?i=flutter,dart\&theme=dark)"/>
+\</p>
+
+Building cross-platform mobile applications with Flutter and Dart.
+
+**Backend & Database**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,mysql&theme=dark](https://skillicons.dev/icons?i=python,fastapi,mysql\&theme=dark)"/>
+\</p>
+
+Developing REST APIs using Python and FastAPI, with MySQL for database management.
+
+**Exploring Next**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,aws,docker&theme=dark](https://skillicons.dev/icons?i=linux,aws,docker\&theme=dark)"/>
+\</p>
+
+Exploring Linux, cloud infrastructure and container technologies.
+
+## 06 — AI-assisted development
+
+| Tool            | How I use it                    |
+| --------------- | ------------------------------- |
+| ChatGPT         | Learning & debugging            |
+| Gemini          | Exploring AI assistance         |
+| AI Coding Tools | Exploring development workflows |
+
+AI helps me understand unfamiliar concepts, troubleshoot errors, and improve my development workflow.
+
+I believe AI is a development assistant, not a replacement for understanding the code.
+
+## 07 — github stats
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=ItxP4vii&show_icons=true&theme=transparent&title_color=ff3333&icon_color=ff3333&text_color=ffffff&border_color=ff3333](https://github-readme-stats.vercel.app/api?username=ItxP4vii\&show_icons=true\&theme=transparent\&title_color=ff3333\&icon_color=ff3333\&text_color=ffffff\&border_color=ff3333)" width="49%"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ItxP4vii&layout=compact&theme=transparent&title_color=ff3333&text_color=ffffff&border_color=ff3333](https://github-readme-stats.vercel.app/api/top-langs/?username=ItxP4vii\&layout=compact\&theme=transparent\&title_color=ff3333\&text_color=ffffff\&border_color=ff3333)" width="49%"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ItxP4vii&theme=dark&ring=ff3333&fire=ff3333&currStreakLabel=ff3333&border=ff3333](https://github-readme-streak-stats.herokuapp.com/?user=ItxP4vii\&theme=dark\&ring=ff3333\&fire=ff3333\&currStreakLabel=ff3333\&border=ff3333)"/>
+\</p>
+
+**Contribution Snake**
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/ItxP4vii/ItxP4vii/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ItxP4vii/ItxP4vii/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake"/>
+\</p>
+
+## 08 — connect
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/ItxP4vii](https://github.com/ItxP4vii)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge&logo=github&logoColor=ff3333](https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge\&logo=github\&logoColor=ff3333)"/>
+&#x20; \</a>
+\</p>
+
+Open to learning, collaborating, building projects, and connecting with fellow developers.
 
 ---
 
-## `05 — development pipeline`
+\<p align="center">
+&#x20; \<code>© PAVITHRAN K — BUILDING ONE PROJECT AT A TIME.\</code>
+\</p>
 
-```text
-       💡 IDEA
-          |
-          v
-     PLAN & DESIGN
-          |
-          v
-      DEVELOPMENT
-          |
-          v
-      API + DATABASE
-          |
-          v
-       TESTING
-          |
-          v
-      DEBUGGING
-          |
-          v
-       IMPROVE
-```
-
----
-
-## `06 — developer mindset`
-
-> "Great developers aren't born knowing everything. They keep learning until they can build anything."
-
-I believe practical experience, curiosity, and consistency are the keys to becoming a better developer.
-
----
-
-## `07 — github statistics`
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ItxP4vii&show_icons=true&theme=transparent&title_color=ff3333&icon_color=ff3333&text_color=ffffff&border_color=ff3333&hide_border=false" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItxP4vii&layout=compact&theme=transparent&title_color=ff3333&text_color=ffffff&border_color=ff3333" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ItxP4vii&theme=dark&ring=ff3333&fire=ff3333&currStreakLabel=ff3333&sideLabels=ffffff&border=ff3333" />
-</p>
-
----
-
-## `08 — contribution activity`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ItxP4vii&bg_color=0d0d0d&color=ff3333&line=ff3333&point=ffffff&area=true&hide_border=true" width="100%"/>
-</p>
-
----
-
-## `09 — connect`
-
-<p align="center">
-  <a href="https://github.com/ItxP4vii">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=ff3333"/>
-  </a>
-</p>
-
-<p align="center">
-  Open to learning, collaboration, and interesting development projects.
-</p>
-
-<p align="center">
-  <code>⚡ BUILT WITH CURIOSITY · POWERED BY COFFEE · ALWAYS LEARNING</code>
-</p>
-
-<p align="center">
-  © Pavithran K
-</p>
+\<p align="center">
+&#x20; \<code>built with curiosity & caffeine · debugged before shipped.\</code>
+\</p>
