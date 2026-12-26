@@ -1,186 +1,196 @@
-```html
 <div align="center">
 
-```text
-~/github/ItxP4vii $ whoami
-```
+<pre>~/github/ItxP4vii $ whoami</pre>
 
-<h1>ItxP4vii</h1>
+<h1 align="center">ItxP4vii</h1>
 
-<h3> Flutter Developer · Python Developer</h3>
+<h3 align="center">Flutter Developer · Python Developer</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E74C3C&center=true&vCenter=true&width=650&lines=Building+projects+by+day;Learning+systems+by+night;Exploring+technology+every+day" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E74C3C&center=true&vCenter=true&width=650&lines=Building+projects+by+day;Learning+systems+by+night;Exploring+technology+every+day" />
+</p>
 
-<br/>
-
-<a href="https://github.com/ItxP4vii">
-<img src="https://img.shields.io/badge/GitHub-ItxP4vii-e74c3c?style=flat-square&logo=github&logoColor=white&labelColor=0d0505" />
-</a>
-<a href="https://github.com/ItxP4vii">
-<img src="https://img.shields.io/badge/Status-Building-e74c3c?style=flat-square&labelColor=0d0505" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=ItxP4vii&style=flat-square&color=e74c3c&labelColor=0d0505&label=views" />
+<p align="center">
+  <a href="https://github.com/ItxP4vii">
+    <img src="https://img.shields.io/badge/GitHub-ItxP4vii-e74c3c?style=flat-square&logo=github&logoColor=white&labelColor=0d0505" />
+  </a>
+  <a href="https://github.com/ItxP4vii">
+    <img src="https://img.shields.io/badge/Status-Building-e74c3c?style=flat-square&labelColor=0d0505" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ItxP4vii&style=flat-square&color=e74c3c&labelColor=0d0505&label=views" />
+</p>
 
 </div>
 
 ---
-```
-## 01 — init
+<h3>01 — init</h3>
 
 ```yaml
-name:       Pavithran K
+name:       P4vii
 location:   "Tamil Nadu, India"
-education:  BCA
 focus:      Python · Flutter · Backend Development
-building:   NearServ — Local Service Provider Platform
-database:   MySQL
-interests:  Hardware · Networking · Cloud Computing
-ai_assist:  ChatGPT for learning, debugging and problem-solving
 fun_fact:   "Every error has a story. I just debug until I find it."
 ```
 
-I enjoy turning ideas into working applications. Currently exploring mobile development, backend architecture, and the technology behind computer systems.
-
-## 02 — arsenal
+---
+<h3>02 — arsenal</h3>
+<div align="center">
 
 **Languages**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=python,dart,mysql&theme=dark" />
-</p>
+</p><br><br>
 
 **Mobile & Backend Development**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=flutter,fastapi&theme=dark" />
-</p>
+</p><br><br>
 
 **Database & Development**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" />
-</p>
+</p><br><br>
+</div>
 
-My current development workflow revolves around Python and Flutter. I use FastAPI to build backend APIs and MySQL to manage application data.
+---
+<h3>03 — pipeline</h3>
 
-## 03 — pipeline
+<div align="center">
 
-Most of my application development follows a simple pattern: build the mobile interface, connect it to the backend, manage the data, and test the complete workflow.
 
-```text
-     Flutter Mobile App
-             |
-             v
-       FastAPI Backend
-             |
-             v
-        REST APIs
-             |
-             v
-        MySQL Database
-             |
-             v
-       Testing & Debugging
-             |
-             v
-       Working Application
-```
 
-One of my current projects, NearServ, follows this architecture to connect customers with nearby local service providers.
+<img src="https://img.shields.io/badge/IDEA-e74c3c?style=for-the-badge&labelColor=0d0505" />
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/DEVELOPMENT-e74c3c?style=for-the-badge&labelColor=0d0505" />
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/TESTING-e74c3c?style=for-the-badge&labelColor=0d0505" />
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/DEBUGGING-e74c3c?style=for-the-badge&labelColor=0d0505" />
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/IMPROVEMENT-e74c3c?style=for-the-badge&labelColor=0d0505" />
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/DEPLOYMENT-e74c3c?style=for-the-badge&labelColor=0d0505" />
 
-## 04 — tools & infrastructure
 
-| Tool | Purpose |
-|---|---|
-| Python | Backend programming |
-| Flutter | Mobile development |
-| FastAPI | API development |
-| MySQL | Database management |
-| XAMPP | Local development |
-| VS Code | Code editor |
-| Android Studio | Android emulator |
-| Git | Version control |
-| GitHub | Code hosting |
 
-## 05 — stack
+</div>
 
-**Mobile & Frontend**
+---
+<h3>04 — tools & infrastructure</h3>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
-</p>
+<div align="center">
 
-Building cross-platform mobile applications with Flutter and Dart.
 
-**Backend & Database**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 
-Developing REST APIs using Python and FastAPI, with MySQL for database management.
+<br/>
 
-**Exploring Next**
+<img src="https://img.shields.io/badge/Antigravity-e74c3c?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,aws,docker&theme=dark" />
-</p>
+</div>
 
-Exploring Linux, cloud infrastructure and container technologies.
+---
+<h3>05 — stack</h3>
 
-## 06 — AI-assisted development
+<div align="center">
 
-| Tool | How I use it |
-|---|---|
-| ChatGPT | Learning & debugging |
-| Gemini | Exploring AI assistance |
-| AI Coding Tools | Exploring development workflows |
 
-AI helps me understand unfamiliar concepts, troubleshoot errors, and improve my development workflow.
 
-I believe AI is a development assistant, not a replacement for understanding the code.
+<h3>Programming Languages</h3>
 
-## 07 — github stats
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=mysql&logoColor=white" />
+
+<br/><br/>
+
+<h3>Frameworks & Backend</h3>
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+
+<br/><br/>
+
+<h3>Database & API</h3>
+
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-e74c3c?style=for-the-badge&logo=fastapi&logoColor=white" />
+
+</div>
+
+---
+<h3>06 — AI-assisted development</h3>
+
+<div align="center">
+
+
+
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Antigravity-e74c3c?style=for-the-badge&logo=google&logoColor=white" />
+
+<br/><br/>
+
+**AI-powered learning · Coding assistance · Debugging · Problem solving**
+
+*Using AI to learn faster, build smarter, and improve development skills.*
+
+</div>
+
+---
+<h3>07 — github stats</h3>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center">
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=ItxP4vii&show_icons=true&theme=dark&bg_color=0d0505&title_color=e74c3c&icon_color=e74c3c&text_color=ffffff&border_color=333333" />
+</td>
+<td align="center">
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ItxP4vii&layout=compact&theme=dark&bg_color=0d0505&title_color=e74c3c&text_color=ffffff&border_color=333333" />
+</td>
+</tr>
+</table>
+<br>
+<h3>Contribution Snake</h3>
+
+<img width="100%" src="https://raw.githubusercontent.com/ItxP4vii/ItxP4vii/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+---
+<h3>08 — connect</h3>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ItxP4vii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff3333&icon_color=ff3333&text_color=ffffff"
-    height="170"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItxP4vii&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff3333&text_color=ffffff"
-    height="170"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=ItxP4vii&theme=dark&hide_border=true&ring=ff3333&fire=ff3333&currStreakLabel=ff3333"
-    width="70%"
-  />
-</p>
-**Contribution Snake**
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ItxP4vii/ItxP4vii/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
-</p>
-
-## 08 — connect
-
-<p align="left">
   <a href="https://github.com/ItxP4vii">
     <img src="https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge&logo=github&logoColor=ff3333" />
   </a>
 </p>
 
-Open to learning, collaborating, building projects, and connecting with fellow developers.
-
----
-
 <p align="center">
-  <code>© PAVITHRAN K — BUILDING ONE PROJECT AT A TIME.</code>
+  <sub>Open to learning, collaborating, building projects, and connecting with fellow developers.</sub>
 </p>
 
 <p align="center">
-  <code>built with curiosity & caffeine · debugged before shipped.</code>
+  <sub><code>© P4vii — BUILDING ONE PROJECT AT A TIME.</code></sub>
+</p>
+
+<p align="center">
+  <sub><code>built with curiosity & fun mind · debugged before shipped.</code></sub>
 </p>
