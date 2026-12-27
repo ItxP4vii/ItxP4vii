@@ -93,6 +93,8 @@ fun_fact:   "Every error has a story. I just debug until I find it."
 <br/>
 
 <img src="https://img.shields.io/badge/Antigravity-e74c3c?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 
